@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Correduría de Seguros en Sevilla - Legal Riesgos</title>
+<meta content="Expertos en asesoramiento técnico-legal y gestión de riesgos para particulares y empresas en Sevilla. Auditoría de seguros independiente." name="description"/>
+<link href="https://legalriesgos.com/" rel="canonical"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "surface-container-lowest": "#ffffff",
+                "on-surface-variant": "#44474d",
+                "tertiary": "#0b1627",
+                "surface-bright": "#f8f9fa",
+                "secondary-container": "#fed488",
+                "background": "#f8f9fa",
+                "surface-container-high": "#e7e8e9",
+                "on-tertiary-fixed": "#111c2c",
+                "on-background": "#191c1d",
+                "inverse-on-surface": "#f0f1f2",
+                "error-container": "#ffdad6",
+                "tertiary-container": "#202b3c",
+                "secondary-fixed-dim": "#e9c176",
+                "surface-container": "#edeeef",
+                "on-secondary": "#ffffff",
+                "primary-fixed-dim": "#b6c7e8",
+                "on-primary-container": "#8293b2",
+                "surface-variant": "#e1e3e4",
+                "outline-variant": "#c5c6ce",
+                "on-tertiary-container": "#8792a7",
+                "on-secondary-fixed-variant": "#5d4201",
+                "surface": "#f8f9fa",
+                "error": "#ba1a1a",
+                "on-primary": "#ffffff",
+                "on-error": "#ffffff",
+                "on-tertiary-fixed-variant": "#3c475a",
+                "on-tertiary": "#ffffff",
+                "on-secondary-container": "#785a1a",
+                "secondary": "#775a19",
+                "surface-tint": "#4e5f7c",
+                "inverse-surface": "#2e3132",
+                "on-primary-fixed-variant": "#374763",
+                "primary-container": "#1a2b45",
+                "secondary-fixed": "#ffdea5",
+                "on-surface": "#191c1d",
+                "on-primary-fixed": "#091c35",
+                "on-secondary-fixed": "#261900",
+                "surface-container-highest": "#e1e3e4",
+                "surface-container-low": "#f3f4f5",
+                "tertiary-fixed": "#d8e3fa",
+                "on-error-container": "#93000a",
+                "primary": "#04162f",
+                "outline": "#75777e",
+                "inverse-primary": "#b6c7e8",
+                "tertiary-fixed-dim": "#bcc7dd",
+                "primary-fixed": "#d6e3ff",
+                "surface-dim": "#d9dadb"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+            },
+            "spacing": {
+                "section-padding-desktop": "80px",
+                "container-max": "1200px",
+                "unit": "8px",
+                "section-padding-mobile": "40px",
+                "gutter": "24px"
+            },
+            "fontFamily": {
+                "body-md": ["Inter"],
+                "technical-data": ["Inter"],
+                "label-caps": ["Inter"],
+                "headline-sm": ["Playfair Display"],
+                "display-lg-mobile": ["Playfair Display"],
+                "body-lg": ["Inter"],
+                "headline-md": ["Playfair Display"],
+                "display-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "technical-data": ["14px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                "display-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .service-card {
+            border-top: 4px solid #775a19; /* Secondary/Gold accent */
+            transition: transform 0.15s linear, box-shadow 0.15s linear;
+        }
+        .service-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 30px -10px rgba(4, 22, 47, 0.1);
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-secondary-container">
+<!-- TopNavBar -->
+<header class="docked full-width top-0 sticky z-50 bg-surface-container-lowest/95 border-b border-outline-variant transition-all duration-150 ease-linear h-20 flex items-center">
+<div class="flex justify-between items-center w-full px-gutter max-w-container-max mx-auto">
+<a class="font-headline-sm text-headline-sm font-bold tracking-tight text-primary" href="/" title="Ir al inicio de Legal Riesgos">
+            LEGAL RIESGOS
+        </a>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="font-label-caps text-label-caps text-primary dark:text-primary-fixed border-b-2 border-secondary font-semibold pb-1" href="#particulares" title="Ver seguros para particulares">Particulares</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant font-body-md hover:text-primary transition-colors duration-150" href="#empresas" title="Ver seguros para empresas">Empresas</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant font-body-md hover:text-primary transition-colors duration-150" href="#inmuebles" title="Ver seguros para inmuebles">Inmuebles</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant font-body-md hover:text-primary transition-colors duration-150" href="#nosotros" title="Sobre Legal Riesgos">Nosotros</a>
+</nav>
+<a class="bg-primary text-on-primary px-6 py-2 font-body-md font-bold transition-all duration-150 hover:bg-primary-container inline-block" href="/contacto/" title="Pedir presupuesto de seguros">
+            Solicitar Presupuesto
+        </a>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative bg-primary text-on-primary py-section-padding-desktop overflow-hidden">
+<div class="absolute inset-0 opacity-20 pointer-events-none">
+<div class="w-full h-full bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-secondary via-transparent to-transparent"></div>
+</div>
+<div class="max-w-container-max mx-auto px-gutter relative z-10 grid md:grid-cols-2 gap-12 items-center">
+<div>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-6 text-white">
+                    Correduría de Seguros en Sevilla con Asesoramiento Técnico-Jurídico Profesional.
+                </h1>
+<p class="font-body-lg text-body-lg text-surface-variant mb-8 border-l-4 border-secondary pl-6">
+                    "La mayoría de las personas descubren la letra pequeña de su seguro cuando ya es demasiado tarde..."
+                </p>
+<div class="flex flex-wrap gap-4">
+<a class="bg-secondary text-on-secondary px-8 py-4 font-body-md font-bold transition-colors hover:bg-secondary/90 inline-block" href="/contacto/" title="Solicitar presupuesto de seguro gratuito">
+                        Solicitar Presupuesto Gratuito
+                    </a>
+<a class="border-2 border-secondary text-secondary-fixed px-8 py-4 font-body-md font-bold transition-colors hover:bg-secondary/10 inline-block" href="#nosotros" title="Conocer nuestra ventaja técnica">
+                        ¿Por qué un Corredor Especializado?
+                    </a>
+</div>
+</div>
+<div class="hidden md:block">
+<div class="aspect-[4/3] bg-surface-container-high relative border border-outline-variant p-4">
+<img alt="Interior de despacho profesional en Sevilla con ambiente jurídico y elegante" class="w-full h-full object-cover grayscale brightness-75 hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkI3Gticqp2iU8XdyhvNzWhhWtlpCJN_orvdReQcIdMzHjpOxAjJY73a9q9b-v0YKNYEdiVWodtqpqGlU16-pGTdQXIig5biwFtiihy9HjkEImzB4BzYrUZq-8hm_JvK8ncq0i7DK7erlL2ST7Juy91dio5_I1mBpAYX1jRRUvnL9u7clHkqbG3TFvYw4Ld5gcl6Jc-lL2xSvvhKq4LK1FkKQLRJdmIW_zbyd1V9FUe67PZqKJwmr6mwQFkJSjKHRCVtdH57gI_Hk"/>
+<div class="absolute -bottom-6 -left-6 bg-secondary p-6 shadow-xl">
+<span class="material-symbols-outlined text-4xl text-on-secondary mb-2" data-icon="gavel">gavel</span>
+<div class="font-label-caps text-on-secondary">Visión Jurídica</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Seguros Particulares -->
+<section class="py-section-padding-desktop bg-surface" id="particulares">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="mb-12">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Seguros para Particulares: Protege lo que más te importa con criterio legal.</h2>
+<p class="text-on-surface-variant max-w-2xl font-body-md">Análisis experto de coberturas para asegurar la tranquilidad de su familia y la integridad de su patrimonio personal.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Service Cards -->
+<a class="service-card bg-surface-container-lowest p-8 border border-outline-variant flex flex-col items-start transition-all duration-500 opacity-100 translate-y-0" href="/seguro-de-hogar/" title="Más información sobre seguro de hogar">
+<span class="material-symbols-outlined text-primary mb-4" data-icon="home">home</span>
+<h3 class="font-headline-sm text-headline-sm mb-2">Seguro de Hogar</h3>
+<p class="text-on-surface-variant font-body-md text-sm">Coberturas completas para su vivienda habitual o segunda residencia.</p>
+</a>
+<a class="service-card bg-surface-container-lowest p-8 border border-outline-variant flex flex-col items-start transition-all duration-500 opacity-100 translate-y-0" href="/seguro-de-salud/" title="Más información sobre seguros de salud">
+<span class="material-symbols-outlined text-primary mb-4" data-icon="medical_services">medical_services</span>
+<h3 class="font-headline-sm text-headline-sm mb-2">Seguro de Salud</h3>
+<p class="text-on-surface-variant font-body-md text-sm">Acceso a la mejor medicina privada sin listas de espera.</p>
+</a>
+<a class="service-card bg-surface-container-lowest p-8 border border-outline-variant flex flex-col items-start transition-all duration-500 opacity-100 translate-y-0" href="/seguro-de-vida/" title="Más información sobre seguros de vida">
+<span class="material-symbols-outlined text-primary mb-4" data-icon="favorite">favorite</span>
+<h3 class="font-headline-sm text-headline-sm mb-2">Seguro de Vida</h3>
+<p class="text-on-surface-variant font-body-md text-sm">Protección financiera para los que más quiere en cualquier circunstancia.</p>
+</a>
+<a class="service-card bg-surface-container-lowest p-8 border border-outline-variant flex flex-col items-start transition-all duration-500 opacity-100 translate-y-0" href="/seguro-de-decesos/" title="Más información sobre seguros de decesos">
+<span class="material-symbols-outlined text-primary mb-4" data-icon="shield_moon">shield_moon</span>
+<h3 class="font-headline-sm text-headline-sm mb-2">Seguro de Decesos</h3>
+<p class="text-on-surface-variant font-body-md text-sm">Gestión integral y apoyo jurídico en los momentos más difíciles.</p>
+</a>
+<div class="service-card bg-surface-container-lowest p-8 border border-outline-variant flex flex-col items-start transition-all duration-500 opacity-100 translate-y-0">
+<span class="material-symbols-outlined text-primary mb-4" data-icon="personal_injury">personal_injury</span>
+<h3 class="font-headline-sm text-headline-sm mb-2">Seguro de Accidentes</h3>
+<p class="text-on-surface-variant font-body-md text-sm">Indemnizaciones capitales por invalidez o fallecimiento accidental.</p>
+</div>
+<div class="service-card bg-surface-container-lowest p-8 border border-outline-variant flex flex-col items-start transition-all duration-500 opacity-100 translate-y-0">
+<span class="material-symbols-outlined text-primary mb-4" data-icon="directions_car">directions_car</span>
+<h3 class="font-headline-sm text-headline-sm mb-2">Seguro de Autos</h3>
+<p class="text-on-surface-variant font-body-md text-sm">Pólizas optimizadas con defensa jurídica de libre elección.</p>
+</div>
+<div class="service-card bg-surface-container-lowest p-8 border border-outline-variant flex flex-col items-start transition-all duration-500 opacity-100 translate-y-0">
+<span class="material-symbols-outlined text-primary mb-4" data-icon="sailing">sailing</span>
+<h3 class="font-headline-sm text-headline-sm mb-2">Embarcaciones</h3>
+<p class="text-on-surface-variant font-body-md text-sm">Seguros náuticos especializados para recreo y profesional.</p>
+</div>
+<div class="bg-primary/5 p-8 border-2 border-dashed border-primary/20 flex flex-col justify-center items-center text-center">
+<p class="font-headline-sm text-headline-sm text-primary mb-4">¿Necesita otro seguro?</p>
+<a class="text-secondary font-bold underline" href="/contacto/" title="Consultar otros tipos de seguros">Consultar Otros</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Seguros Empresas -->
+<section class="py-section-padding-desktop bg-surface-container-low border-y border-outline-variant" id="empresas">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div class="max-w-2xl">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Seguros para Empresas y Autónomos: Blindaje Técnico y Patrimonial.</h2>
+<p class="text-on-surface-variant font-body-md">Nuestra formación jurídica nos permite realizar auditorías de seguros para eliminar riesgos ocultos en la letra pequeña de los contratos.</p>
+</div>
+<span class="font-label-caps text-label-caps bg-primary text-on-primary px-4 py-2">Consultoría Corporativa</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-px bg-outline-variant border border-outline-variant">
+<!-- Bento-style grid with border-spacing effect -->
+<a class="bg-surface-container-lowest p-8 flex flex-col hover:bg-surface transition-colors" href="/responsabilidad-civil/" title="Seguro de Responsabilidad Civil para Empresas">
+<span class="material-symbols-outlined text-secondary mb-4" data-icon="business_center">business_center</span>
+<h3 class="font-headline-sm text-headline-sm mb-3">RC para Empresas</h3>
+<p class="text-sm text-on-surface-variant">Protección integral frente a reclamaciones de terceros por la actividad empresarial.</p>
+</a>
+<a class="bg-surface-container-lowest p-8 flex flex-col hover:bg-surface transition-colors" href="/accidentes-de-convenio/" title="Seguro de Accidentes de Convenio">
+<span class="material-symbols-outlined text-secondary mb-4" data-icon="groups">groups</span>
+<h3 class="font-headline-sm text-headline-sm mb-3">Accidentes Convenio</h3>
+<p class="text-sm text-on-surface-variant">Cumplimiento obligatorio de las obligaciones de seguridad social de su sector.</p>
+</a>
+<div class="bg-surface-container-lowest p-8 flex flex-col hover:bg-surface transition-colors">
+<span class="material-symbols-outlined text-secondary mb-4" data-icon="factory">factory</span>
+<h3 class="font-headline-sm text-headline-sm mb-3">Multirriesgo Industrial</h3>
+<p class="text-sm text-on-surface-variant">Cobertura para naves industriales, maquinaria y existencias comerciales.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 flex flex-col hover:bg-surface transition-colors">
+<span class="material-symbols-outlined text-secondary mb-4" data-icon="account_balance">account_balance</span>
+<h3 class="font-headline-sm text-headline-sm mb-3">Seguro D&amp;O</h3>
+<p class="text-sm text-on-surface-variant">Responsabilidad Civil para Directivos y Administradores.</p>
+</div>
+<a class="bg-surface-container-lowest p-8 flex flex-col hover:bg-surface transition-colors" href="/seguro-de-ciberriesgo/" title="Seguro contra Ciberriesgos">
+<span class="material-symbols-outlined text-secondary mb-4" data-icon="lock">lock</span>
+<h3 class="font-headline-sm text-headline-sm mb-3">Ciberriesgo</h3>
+<p class="text-sm text-on-surface-variant">Protección ante ataques informáticos, robo de datos y rescates digitales.</p>
+</a>
+<a class="bg-surface-container-lowest p-8 flex flex-col hover:bg-surface transition-colors" href="/contacto/" title="Seguro de Transportes de Mercancías">
+<span class="material-symbols-outlined text-secondary mb-4" data-icon="local_shipping">local_shipping</span>
+<h3 class="font-headline-sm text-headline-sm mb-3">Transportes</h3>
+<p class="text-sm text-on-surface-variant">Aseguramiento de mercancías y flotas logísticas nacionales e internacionales.</p>
+</a>
+<a class="bg-surface-container-lowest p-8 flex flex-col hover:bg-surface transition-colors lg:col-span-2" href="/seguro-de-caucion/" title="Seguros de Caución y Avales">
+<span class="material-symbols-outlined text-secondary mb-4" data-icon="construction">construction</span>
+<h3 class="font-headline-sm text-headline-sm mb-3">Caución y Avales</h3>
+<p class="text-sm text-on-surface-variant">Soluciones de garantía sin computar en CIRBE, ideales para licitaciones y promociones.</p>
+</a>
+</div>
+</div>
+</section>
+<!-- Section 4: Inmuebles -->
+<section class="py-section-padding-desktop" id="inmuebles">
+<div class="max-w-container-max mx-auto px-gutter grid lg:grid-cols-3 gap-12">
+<div class="lg:col-span-1">
+<h2 class="font-headline-md text-headline-md text-primary mb-6">Soluciones de Seguro Especializadas para el Sector Inmobiliario.</h2>
+<p class="text-on-surface-variant mb-8">Gestionamos los riesgos de activos inmobiliarios con una visión técnica profunda, ideal para Administradores de Fincas e Inversores.</p>
+<div class="bg-primary-container p-6 border-l-4 border-secondary text-on-primary-container">
+<p class="font-technical-data italic">"La correcta delimitación de la zona común vs privada es el origen del 60% de los conflictos en siniestros de comunidades."</p>
+</div>
+</div>
+<div class="lg:col-span-2 grid sm:grid-cols-2 gap-6">
+<div class="bg-white p-8 border border-outline-variant shadow-sm relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-16 h-16 bg-surface-container-high transition-transform group-hover:scale-150 rounded-bl-full"></div>
+<h3 class="font-headline-sm text-headline-sm mb-4 relative z-10">Seguro de Comunidades</h3>
+<p class="text-on-surface-variant text-sm relative z-10">Auditoría de pólizas de edificios y gestión ágil de siniestros multirriesgo.</p>
+</div>
+<div class="bg-white p-8 border border-outline-variant shadow-sm relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-16 h-16 bg-surface-container-high transition-transform group-hover:scale-150 rounded-bl-full"></div>
+<h3 class="font-headline-sm text-headline-sm mb-4 relative z-10">Impago de Alquiler</h3>
+<p class="text-on-surface-variant text-sm relative z-10">Garantía de rentas y defensa jurídica ante desahucios para propietarios.</p>
+</div>
+<a class="bg-white p-8 border border-outline-variant shadow-sm relative overflow-hidden group sm:col-span-2" href="/seguro-de-caucion/" title="Garantías y avales inmobiliarios">
+<div class="absolute top-0 right-0 w-16 h-16 bg-surface-container-high transition-transform group-hover:scale-150 rounded-bl-full"></div>
+<h3 class="font-headline-sm text-headline-sm mb-4 relative z-10">Caución y Avales para Promotoras</h3>
+<p class="text-on-surface-variant text-sm relative z-10">Soluciones de garantía sin computar en CIRBE, ideales para licitaciones y promociones inmobiliarias.</p>
+</a>
+</div>
+</div>
+</section>
+<!-- Section 5: Ventaja Técnica -->
+<section class="py-section-padding-desktop bg-primary text-on-primary" id="nosotros">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md mb-4 text-white">Auditoría de Seguros: La ventaja de un mediador técnico y legal.</h2>
+<div class="w-24 h-1 bg-secondary mx-auto"></div>
+</div>
+<div class="grid md:grid-cols-2 gap-16">
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="bg-secondary p-3 rounded-full shrink-0">
+<span class="material-symbols-outlined text-on-secondary" data-icon="policy">policy</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm mb-3">En la Contratación (Auditoría Preventiva)</h3>
+<p class="text-on-primary/80 font-body-md">No somos meros comparadores de precios. Analizamos el condicionado general y particular para detectar exclusiones lesivas o infra-seguro. Nuestra labor es garantizar que la póliza responda exactamente cuando se necesite.</p>
+</div>
+</div>
+</div>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="bg-secondary p-3 rounded-full shrink-0">
+<span class="material-symbols-outlined text-on-secondary" data-icon="balance">balance</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm mb-3">En el Siniestro (Defensa Técnica Exclusiva)</h3>
+<p class="text-on-primary/80 font-body-md">Frente a la aseguradora, usted no está solo. Gestionamos la defensa extrajudicial de sus intereses, rebatiendo interpretaciones restrictivas basándonos en jurisprudencia y técnica aseguradora.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Legal Note -->
+<section class="py-12 bg-surface-container-high">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="bg-[#FCFBF7] border-l-4 border-primary p-8 shadow-sm">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-primary" data-icon="info">info</span>
+<h4 class="font-label-caps text-label-caps text-primary">Nota de Transparencia Legal</h4>
+</div>
+<p class="text-on-surface-variant text-sm italic">LEGAL RIESGOS opera como Correduría de Seguros independiente, inscrita en el Registro Especial de la DGSFP con clave F-3325. Nuestro asesoramiento se basa en un análisis objetivo y personalizado de una pluralidad de ofertas del mercado.</p>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-section-padding-desktop bg-white">
+<div class="max-w-container-max mx-auto px-gutter text-center">
+<h2 class="font-headline-md text-headline-md text-primary mb-8">Asegure su tranquilidad con rigor jurídico en Sevilla.</h2>
+<p class="text-on-surface-variant font-body-lg mb-10 max-w-2xl mx-auto">¿Cuándo fue la última vez que un experto revisó sus riesgos reales? Solicite una auditoría de seguros gratuita hoy mismo.</p>
+<a class="bg-primary text-on-primary px-10 py-5 font-body-md font-bold text-lg hover:bg-primary/95 transition-all shadow-lg hover:shadow-xl inline-block" href="/contacto/" title="Solicitar estudio de pólizas gratuito">
+                Solicitar Estudio Gratuito de Pólizas
+            </a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary border-t-4 border-secondary">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter py-section-padding-desktop px-gutter max-w-container-max mx-auto">
+<div class="md:col-span-1">
+<div class="font-headline-sm text-headline-sm font-bold text-secondary-fixed mb-6">LEGAL RIESGOS</div>
+<p class="text-surface-variant/80 text-sm leading-relaxed">
+                Correduría de Seguros en Sevilla especializada en auditoría técnica y defensa del asegurado. Seguridad jurídica en cada póliza.
+            </p>
+<nav class="mt-6 flex flex-col gap-2">
+<a class="text-surface-variant/80 hover:text-white transition-colors duration-200 text-sm" href="/" title="Ir al inicio">Inicio</a>
+<a class="text-surface-variant/80 hover:text-white transition-colors duration-200 text-sm" href="#nosotros" title="Sobre nosotros">Nosotros</a>
+</nav>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-white mb-6">Servicios</h4>
+<ul class="space-y-3">
+<li><a class="text-surface-variant/80 hover:text-white transition-colors duration-200 text-sm" href="/responsabilidad-civil/" title="Detalles sobre Responsabilidad Civil">Responsabilidad Civil</a></li>
+<li><a class="text-surface-variant/80 hover:text-white transition-colors duration-200 text-sm" href="/seguro-de-caucion/" title="Detalles sobre Seguros de Caución">Seguros de Caución</a></li>
+<li><a class="text-surface-variant/80 hover:text-white transition-colors duration-200 text-sm" href="/seguro-de-vida/" title="Detalles sobre Seguros de Vida">Seguros de Vida</a></li>
+<li><a class="text-surface-variant/80 hover:text-white transition-colors duration-200 text-sm" href="/seguro-de-hogar/" title="Detalles sobre Seguros de Hogar">Seguro de Hogar</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-white mb-6">Información Legal</h4>
+<ul class="space-y-3">
+<li><a class="text-surface-variant/80 hover:text-white transition-colors duration-200 text-sm" href="/responsabilidad-civil/" title="Leer aviso legal">Aviso Legal</a></li>
+<li><a class="text-surface-variant/80 hover:text-white transition-colors duration-200 text-sm" href="/seguro-de-caucion/" title="Leer política de privacidad">Política de Privacidad</a></li>
+<li><a class="text-surface-variant/80 hover:text-white transition-colors duration-200 text-sm" href="/seguro-de-vida/" title="Leer política de cookies">Política de Cookies</a></li>
+<li><a class="text-surface-variant/80 hover:text-white transition-colors duration-200 text-sm" href="/seguro-de-hogar/" title="Atención al cliente y reclamaciones">Atención al Cliente</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-white mb-6">Contacto</h4>
+<ul class="space-y-3">
+<li class="flex items-center gap-2 text-surface-variant/80 text-sm">
+<span class="material-symbols-outlined text-secondary-fixed text-sm" data-icon="location_on">location_on</span>
+<a class="hover:text-white transition-colors" href="https://maps.google.com" rel="noopener" target="_blank" title="Ver ubicación en Google Maps">Paseo de las Delicias número 1, 5ª Planta. 41.001 - SEVILLA</a>
+</li>
+<li class="flex items-center gap-2 text-surface-variant/80 text-sm">
+<span class="material-symbols-outlined text-secondary-fixed text-sm" data-icon="mail">mail</span>
+<a class="hover:text-white transition-colors" href="mailto:info@legalriesgos.com" title="Enviar correo electrónico">info@legalriesgos.com</a>
+</li>
+<li class="flex items-center gap-2 text-surface-variant/80 text-sm">
+<span class="material-symbols-outlined text-secondary-fixed text-sm" data-icon="phone">phone</span>
+<a class="hover:text-white transition-colors" href="tel:+34954000000" title="Llamar por teléfono">+34 954 000 000</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="border-t border-white/10 py-8 px-gutter">
+<div class="max-w-container-max mx-auto text-center">
+<p class="text-surface-variant/60 text-xs">© 2024 LEGAL RIESGOS. Todos los derechos reservados. Correduría de Seguros Colegiada. Inscrita en el registro de la DGSFP con clave F-3325.</p>
+</div>
+</div>
+</footer>
+<script>
+    // Smooth reveal on scroll for service cards
+    const observerOptions = {
+        threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.remove('opacity-0', 'translate-y-4');
+                entry.target.classList.add('opacity-100', 'translate-y-0');
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.service-card').forEach(card => {
+        card.classList.add('opacity-0', 'translate-y-4', 'transition-all', 'duration-500');
+        observer.observe(card);
+    });
+</script>
+</body></html>

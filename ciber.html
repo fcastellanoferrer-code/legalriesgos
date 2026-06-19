@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Seguro de Ciberriesgo en Sevilla | Protección de Datos | Legal Riesgos</title>
+<meta content="Proteja su empresa frente a ataques informáticos y brechas de seguridad con nuestra auditoría técnica de ciberriesgos." name="description"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#1a2b45",
+                    "surface-dim": "#d9dadb",
+                    "tertiary-container": "#202b3c",
+                    "primary-fixed-dim": "#b6c7e8",
+                    "outline": "#75777e",
+                    "surface-tint": "#4e5f7c",
+                    "primary": "#04162f",
+                    "on-tertiary-fixed-variant": "#3c475a",
+                    "surface-container-high": "#e7e8e9",
+                    "on-background": "#191c1d",
+                    "secondary-container": "#fed488",
+                    "tertiary": "#0b1627",
+                    "on-tertiary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "primary-fixed": "#d6e3ff",
+                    "surface-container": "#edeeef",
+                    "secondary": "#775a19",
+                    "on-primary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed": "#111c2c",
+                    "on-error": "#ffffff",
+                    "secondary-fixed": "#ffdea5",
+                    "surface-bright": "#f8f9fa",
+                    "inverse-surface": "#2e3132",
+                    "tertiary-fixed": "#d8e3fa",
+                    "on-surface-variant": "#44474d",
+                    "secondary-fixed-dim": "#e9c176",
+                    "surface-container-highest": "#e1e3e4",
+                    "on-primary-fixed": "#091c35",
+                    "inverse-on-surface": "#f0f1f2",
+                    "on-tertiary-container": "#8792a7",
+                    "background": "#f8f9fa",
+                    "inverse-primary": "#b6c7e8",
+                    "error-container": "#ffdad6",
+                    "surface-variant": "#e1e3e4",
+                    "on-secondary-container": "#785a1a",
+                    "tertiary-fixed-dim": "#bcc7dd",
+                    "outline-variant": "#c5c6ce",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "surface": "#f8f9fa",
+                    "on-primary-fixed-variant": "#374763",
+                    "on-surface": "#191c1d",
+                    "surface-container-low": "#f3f4f5",
+                    "on-primary-container": "#8293b2",
+                    "on-error-container": "#93000a",
+                    "on-secondary-fixed": "#261900",
+                    "on-secondary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "container-max": "1200px",
+                    "section-padding-mobile": "40px",
+                    "section-padding-desktop": "80px",
+                    "gutter": "24px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["Playfair Display"],
+                    "technical-data": ["Inter"],
+                    "headline-md": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"],
+                    "body-lg": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "technical-data": ["14px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .active-nav { border-bottom: 2px solid #fed488; padding-bottom: 4px; color: #04162f; }
+        .hero-gradient { background: linear-gradient(rgba(4, 22, 47, 0.85), rgba(4, 22, 47, 0.95)); }
+        .card-shadow-hover:hover { box-shadow: 0 10px 30px -10px rgba(26, 43, 69, 0.04); }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased">
+<!-- Header / TopAppBar -->
+<header class="sticky top-0 z-50 flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto bg-surface border-b border-outline-variant">
+<a class="font-headline-md text-headline-md text-primary tracking-tight" href="/" title="Ir a la página principal de Legal Riesgos">LEGAL RIESGOS</a>
+<nav class="hidden md:flex gap-8">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary hover:opacity-80 transition-opacity" href="/#particulares">Particulares</a>
+<a class="font-label-caps text-label-caps text-primary border-b-2 border-secondary-container pb-1 hover:opacity-80 transition-opacity" href="/#empresas">Empresas</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary hover:opacity-80 transition-opacity" href="/#inmuebles">Inmuebles</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary hover:opacity-80 transition-opacity" href="/#nosotros">Nosotros</a>
+</nav>
+<a class="hidden md:block bg-primary text-on-primary px-6 py-3 font-label-caps text-label-caps uppercase hover:opacity-90 transition-opacity" href="/contacto/" title="Pedir presupuesto de seguro de ciberriesgo">Solicitar Presupuesto</a>
+<button aria-label="Abrir menú de navegación" class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[600px] flex items-center bg-primary overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Ciberseguridad empresarial y flujos de datos protegidos en un entorno digital corporativo" class="w-full h-full object-cover opacity-30" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVqpx4PeohdKVLYAUq3rNfcu0UewjaZu6GDPjBTmsX2GnqvZYMeHM1Dxn-fmqhcNV9jEnT2x6p5WXRyq_XjG4QpZka4ZvfIdlULUZEo7flTn9_dU01edSFNT-jW4pOY_ASHbZjwbWDasSYTRY27Ofo4qmzdlpflxdktRXgmUOo50AtFlWoM-3torVotVKkPjtXCb4Du2-rQ7JlyQzoEoz9JX1y5x5G_jwGkTYSbV5jwudOuhm76sm6fx2K7TnOzdUWEOPbgHwQ_6Q"/>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-gutter w-full">
+<div class="max-w-2xl text-on-primary">
+<span class="font-label-caps text-label-caps text-secondary-fixed mb-4 block tracking-widest uppercase">Seguridad Digital Corporativa</span>
+<h1 class="font-display-lg text-display-lg mb-6 leading-tight">Seguro de Ciberriesgo: Protección integral contra ataques informáticos</h1>
+<p class="font-body-lg text-body-lg mb-10 text-on-primary-container">Especialistas en la gestión de riesgos digitales. Protegemos su activo más valioso frente al secuestro de datos, brechas de seguridad y las consecuencias legales ante la AEPD.</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="bg-secondary-fixed text-on-secondary-fixed px-8 py-4 font-label-caps text-label-caps text-center hover:bg-secondary-fixed-dim transition-colors duration-200" href="/contacto/" title="Hablar con un experto en seguros de ciberriesgo">CONTACTAR CON UN CONSULTOR</a>
+<a class="border-2 border-on-primary text-on-primary px-8 py-4 font-label-caps text-label-caps text-center hover:bg-on-primary hover:text-primary transition-all duration-200" href="#riesgos" title="Ver coberturas detalladas del seguro">EXPLORAR COBERTURAS</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Riesgos & Coberturas (Bento Grid) -->
+<section class="py-section-padding-desktop px-gutter max-w-container-max mx-auto" id="riesgos">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Coberturas del Seguro de Ciberriesgo</h2>
+<div class="w-20 h-1 bg-secondary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Ransomware -->
+<div class="md:col-span-8 bg-surface-container-low border border-outline-variant p-8 card-shadow-hover transition-all border-t-4 border-t-secondary relative overflow-hidden group">
+<span class="material-symbols-outlined text-4xl text-secondary mb-6" data-icon="lock_open">lock_open</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Secuestro de Datos (Ransomware)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">Gestión técnica y financiera inmediata ante bloqueos de sistemas. Cubrimos el coste de recuperación de datos, negociación con atacantes y pérdidas por interrupción de actividad.</p>
+<img alt="Infraestructura de servidores protegida para evitar la pérdida de datos" class="absolute right-[-10%] bottom-[-10%] w-64 h-64 object-cover opacity-5 grayscale group-hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzfyj78bBzOFrQL-8B-kGPZDto-ONviS9M7F6dBg3hP7L5mQyyaAGc1aQZ3nc3FuUOeGKNxTaZvLKciarj28gnuF-TKR90sbrSENHAY54LrqsynACjsFdHratbeeFYV69qDYVxe1uVfj_9orvlHBEVBuamLekxptcm9AVbSLo02aoERbEoOyIV3Y074RVXgrBc3zVxNnFjVRUR-ulwcqTh_gjy-KftuoCOiWRLBmLMHxrJiwuH2S5IqQDJf2nCkW70kYooAh_xCY0"/>
+</div>
+<!-- Brechas de Datos -->
+<div class="md:col-span-4 bg-white border border-outline-variant p-8 card-shadow-hover transition-all border-t-4 border-t-secondary">
+<span class="material-symbols-outlined text-4xl text-secondary mb-6" data-icon="security">security</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Brechas de Datos</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Protección ante la filtración de información confidencial de clientes o propiedad intelectual. Incluye gastos de notificación y gestión de crisis reputacional.</p>
+</div>
+<!-- Interrupción de Negocio -->
+<div class="md:col-span-4 bg-white border border-outline-variant p-8 card-shadow-hover transition-all border-t-4 border-t-secondary">
+<span class="material-symbols-outlined text-4xl text-secondary mb-6" data-icon="trending_down">trending_down</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Pérdida de Beneficios</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Si un ataque detiene sus operaciones, compensamos la pérdida de ingresos netos que su empresa debería haber generado durante la inactividad.</p>
+</div>
+<!-- AEPD / Legal -->
+<div class="md:col-span-8 bg-primary-container text-on-primary-container p-8 card-shadow-hover transition-all relative overflow-hidden">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-4xl text-secondary-fixed mb-6" data-icon="gavel">gavel</span>
+<h3 class="font-headline-sm text-headline-sm text-white mb-4">Gestión Experta ante la AEPD</h3>
+<p class="font-body-md text-body-md text-primary-fixed-dim max-w-2xl mb-6">Nuestra doble naturaleza como consultoría jurídica y correduría nos permite ofrecer una defensa superior ante la Agencia Española de Protección de Datos. Cubrimos los gastos de defensa legal y la gestión de sanciones administrativas.</p>
+<div class="inline-flex items-center gap-2 text-secondary-fixed font-label-caps text-label-caps">
+<span class="material-symbols-outlined" data-icon="verified_user">verified_user</span>
+                        Diferencial Legal Riesgos
+                    </div>
+</div>
+</div>
+</div>
+</section>
+<!-- Warning / Advise Block -->
+<section class="bg-surface-container-highest py-12">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="bg-[#FCFBF7] border-l-4 border-primary p-8 shadow-sm">
+<div class="flex gap-4 items-start">
+<span class="material-symbols-outlined text-primary" data-icon="info">info</span>
+<div>
+<h4 class="font-technical-data text-technical-data text-primary uppercase mb-2">Aviso de Cumplimiento Normativo</h4>
+<p class="font-body-md text-body-md text-on-surface-variant italic">La nueva directiva NIS2 y el RGPD exigen protocolos de respuesta inmediata. No contar con un seguro especializado puede suponer la responsabilidad civil personal de los administradores ante negligencia en la custodia de datos.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Valor Diferencial Section -->
+<section class="py-section-padding-desktop bg-white">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="aspect-square bg-surface-container-high overflow-hidden">
+<img alt="Consultor experto analizando la protección de datos y seguridad jurídica en oficina" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTmTe2Ju7mHtr8q_qST5GVZYbShTVXxRZR9htpBywpsJaYc3LN6fHquXs3wX1LJpZ_BTxRr-eCLu3U4vfPd-9R0kM4ZOLvHAG2jWNPwzyh6RyxEGlVOfuqVaWsxJBACsfNGX_FsOog9LZGXKrg_tev5w6cvykPqmOZZr9S-9BI1eK7xbGEimzTEJvK8FEm3XL27JMZ5FKCYKUSHG3ztTDBC7ykGJOF_HtcwIPI20Z5fCn9lsKlXhpX8Ni1PfUPT626klB2eXewnkU"/>
+</div>
+<div class="absolute -bottom-8 -right-8 bg-primary p-8 hidden md:block">
+<p class="text-secondary-fixed font-headline-sm text-headline-sm">25+</p>
+<p class="text-white font-label-caps text-label-caps">Años de experiencia jurídica</p>
+</div>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-primary mb-8 leading-tight">Beneficios de elegir nuestra Protección Legal-Digital</h2>
+<ul class="space-y-6">
+<li class="flex gap-4">
+<span class="material-symbols-outlined text-secondary" data-icon="check_circle">check_circle</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary text-[18px]">Defensa ante Sanciones</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">No solo cubrimos el coste; nuestro equipo legal asume la representación directa ante organismos reguladores.</p>
+</div>
+</li>
+<li class="flex gap-4">
+<span class="material-symbols-outlined text-secondary" data-icon="check_circle">check_circle</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary text-[18px]">Respuesta 24/7 de Incidentes</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Equipo técnico forense disponible en minutos para contener la brecha y asegurar la evidencia digital.</p>
+</div>
+</li>
+<li class="flex gap-4">
+<span class="material-symbols-outlined text-secondary" data-icon="check_circle">check_circle</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary text-[18px]">Análisis Preventivo de Riesgos</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Evaluamos su nivel de seguridad antes de la contratación para ajustar la póliza a sus necesidades reales.</p>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- CTA / Contact -->
+<section class="bg-primary py-section-padding-desktop" id="contacto">
+<div class="max-w-container-max mx-auto px-gutter text-center">
+<h2 class="font-display-lg text-display-lg text-white mb-6">Proteja el futuro de su empresa hoy</h2>
+<p class="font-body-lg text-body-lg text-primary-fixed-dim mb-10 max-w-2xl mx-auto">Solicite una auditoría inicial de riesgos sin compromiso. Nuestros consultores le proporcionarán una propuesta técnica y económica personalizada.</p>
+<div class="max-w-xl mx-auto grid grid-cols-1 gap-4 text-left">
+<form class="grid grid-cols-1 gap-4">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<input aria-label="Nombre completo" class="bg-primary-container border-outline text-white p-4 focus:border-secondary outline-none transition-all" placeholder="Nombre completo" type="text"/>
+<input aria-label="Correo corporativo" class="bg-primary-container border-outline text-white p-4 focus:border-secondary outline-none transition-all" placeholder="Correo corporativo" type="email"/>
+</div>
+<input aria-label="Nombre de la empresa" class="bg-primary-container border-outline text-white p-4 focus:border-secondary outline-none transition-all" placeholder="Empresa" type="text"/>
+<textarea aria-label="Detalles de necesidades de protección" class="bg-primary-container border-outline text-white p-4 focus:border-secondary outline-none transition-all" placeholder="Cuéntenos sus necesidades de protección..." rows="4"></textarea>
+<button class="bg-secondary-fixed text-on-secondary-fixed p-4 font-label-caps text-label-caps hover:bg-secondary-fixed-dim transition-all text-center block w-full" title="Solicitar una consultoría gratuita sobre ciberriesgo" type="submit">SOLICITAR CONSULTORÍA GRATUITA</button>
+<p class="text-on-primary-container font-label-caps text-[10px] text-center opacity-60">Al enviar este formulario acepta nuestra Política de Privacidad y el tratamiento de sus datos para fines comerciales.</p>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary text-on-primary w-full border-t border-on-primary-fixed-variant">
+<div class="w-full py-section-padding-desktop px-gutter max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="col-span-1">
+<div class="font-headline-sm text-headline-sm text-secondary-fixed mb-6">LEGAL RIESGOS</div>
+<p class="font-body-md text-body-md text-on-primary-container">Especialistas en la convergencia entre el derecho y la transferencia de riesgos. Estabilidad y precisión para su tranquilidad corporativa.</p>
+</div>
+<div class="col-span-1">
+<h4 class="font-label-caps text-label-caps mb-6 text-white">Servicios</h4>
+<ul class="space-y-4 font-body-md text-body-md">
+<li><a class="text-on-primary-container hover:text-secondary-fixed transition-colors" href="/#empresas">Seguros Empresas</a></li>
+<li><a class="text-on-primary-container hover:text-secondary-fixed transition-colors" href="/#nosotros">Servicios Jurídicos</a></li>
+<li><a class="text-on-primary-container hover:text-secondary-fixed transition-colors" href="/seguro-de-ciberriesgo/">Ciberriesgo</a></li>
+<li><a class="text-on-primary-container hover:text-secondary-fixed transition-colors" href="#">D&amp;O Administradores</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<h4 class="font-label-caps text-label-caps mb-6 text-white">Legal</h4>
+<ul class="space-y-4 font-body-md text-body-md">
+<li><a class="text-on-primary-container hover:text-secondary-fixed transition-colors" href="/#empresas">Aviso Legal</a></li>
+<li><a class="text-on-primary-container hover:text-secondary-fixed transition-colors" href="/#nosotros">Política de Privacidad</a></li>
+<li><a class="text-on-primary-container hover:text-secondary-fixed transition-colors" href="/seguro-de-ciberriesgo/">Cookies</a></li>
+<li><a class="text-on-primary-container hover:text-secondary-fixed transition-colors" href="/contacto/">Atención al Cliente</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<h4 class="font-label-caps text-label-caps mb-6 text-white">Contacto</h4>
+<ul class="space-y-4 font-body-md text-body-md">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-fixed" data-icon="mail">mail</span>
+                    info@legalriesgos.es
+                </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-fixed" data-icon="phone">phone</span>
+                    +34 900 000 000
+                </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-fixed" data-icon="location_on">location_on</span> 
+                    Paseo de las Delicias número 1, 5ª Planta. 41.001 - SEVILLA
+                </li>
+</ul>
+</div>
+</div>
+<div class="border-t border-on-primary-fixed-variant py-8 px-gutter max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-body-md text-[14px] text-on-primary-container">© 2024 LEGAL RIESGOS. Correduría de Seguros y Asesoría Jurídica. DGS: F-3325. Todos los derechos reservados.</p>
+<div class="flex gap-6">
+<a class="text-on-primary-container hover:text-white transition-colors" href="#" title="Seguir a Legal Riesgos en LinkedIn">LinkedIn</a>
+<a class="text-on-primary-container hover:text-white transition-colors" href="#" title="Seguir a Legal Riesgos en Twitter">Twitter</a>
+</div>
+</div>
+</footer>
+<script>
+    // Smooth scroll for anchors
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            const href = this.getAttribute('href');
+            if (href.startsWith('#')) {
+                e.preventDefault();
+                const target = document.querySelector(href);
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            }
+        });
+    });
+
+    // Header transparency shift on scroll
+    window.addEventListener('scroll', () => {
+        const header = document.querySelector('header');
+        if (window.scrollY > 50) {
+            header.classList.add('shadow-sm');
+            header.style.backgroundColor = 'rgba(248, 249, 250, 0.98)';
+        } else {
+            header.classList.remove('shadow-sm');
+            header.style.backgroundColor = '#f8f9fa';
+        }
+    });
+</script>
+</body></html>

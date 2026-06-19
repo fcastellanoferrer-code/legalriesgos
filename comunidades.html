@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Seguro de Comunidades | Auditoría Técnica LEGAL RIESGOS</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-variant": "#e1e3e4",
+                    "inverse-primary": "#b6c7e8",
+                    "on-primary-fixed": "#091c35",
+                    "surface-tint": "#4e5f7c",
+                    "on-error": "#ffffff",
+                    "primary": "#04162f",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#bcc7dd",
+                    "on-tertiary-fixed": "#111c2c",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "tertiary": "#0b1627",
+                    "inverse-surface": "#2e3132",
+                    "tertiary-fixed": "#d8e3fa",
+                    "surface-container": "#edeeef",
+                    "secondary-fixed-dim": "#e9c176",
+                    "on-primary-container": "#8293b2",
+                    "inverse-on-surface": "#f0f1f2",
+                    "surface-container-highest": "#e1e3e4",
+                    "outline": "#75777e",
+                    "background": "#f8f9fa",
+                    "surface-bright": "#f8f9fa",
+                    "surface-dim": "#d9dadb",
+                    "on-primary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "on-secondary-fixed": "#261900",
+                    "outline-variant": "#c5c6ce",
+                    "primary-fixed-dim": "#b6c7e8",
+                    "primary-fixed": "#d6e3ff",
+                    "error-container": "#ffdad6",
+                    "on-background": "#191c1d",
+                    "secondary-fixed": "#ffdea5",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-container": "#202b3c",
+                    "on-tertiary-fixed-variant": "#3c475a",
+                    "secondary-container": "#fed488",
+                    "surface": "#f8f9fa",
+                    "surface-container-low": "#f3f4f5",
+                    "primary-container": "#1a2b45",
+                    "on-tertiary-container": "#8792a7",
+                    "on-secondary-container": "#785a1a",
+                    "surface-container-high": "#e7e8e9",
+                    "on-surface": "#191c1d",
+                    "secondary": "#775a19",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed-variant": "#374763",
+                    "on-surface-variant": "#44474d",
+                    "on-secondary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "section-padding-desktop": "80px",
+                    "gutter": "24px",
+                    "section-padding-mobile": "40px",
+                    "container-max": "1200px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["Playfair Display"],
+                    "body-md": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "display-lg": ["Playfair Display"],
+                    "technical-data": ["Inter"],
+                    "headline-md": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "technical-data": ["14px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-nav { border-bottom: 2px solid #04162f; padding-bottom: 4px; color: #04162f; }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 bg-surface border-b border-surface-variant transition-all duration-150">
+<div class="flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-primary">LEGAL RIESGOS</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Especialidades</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Siniestros</a>
+<a class="font-label-caps text-label-caps text-primary border-b-2 border-primary pb-1" href="#">Comunidades</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Asesoría Jurídica</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Contacto</a>
+</nav>
+<button class="bg-primary text-on-primary px-6 py-3 font-label-caps text-label-caps rounded-DEFAULT hover:bg-primary-container transition-all">Acceso Cliente</button>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[819px] flex items-center overflow-hidden bg-primary-container">
+<div class="absolute inset-0 opacity-40">
+<img class="w-full h-full object-cover" data-alt="A cinematic, low-angle shot of a majestic modern residential building with glass balconies and clean architectural lines. The lighting is early morning gold hour, casting soft shadows across the limestone facade. The atmosphere is professional and secure, reflecting a high-end light mode aesthetic with deep navy blue tones in the shadows. High clarity and premium architectural photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNWX3BNrr3kWTfQQlN_dsoASCyV7qbwhRcv2HKjc6QSVATAw2HBHRg9GOvEFUJT8FxS3UN5Y24zT8fhPXkf9bA_5DXEKU5ABh7kVuDN20S5EXJbprOeAIAE0L8yxCHWJqq9aWNCt08HIi02OcUkAusfwpg6UETzGiDNOtILKprmjcfBgdjPpMoyaqty0df29s4NFzkPyKlkcVzy4Cr8EjAazRBPXC-RvLoug5QD7YJqLc-JKdP8G0OrOUtaQwoydZQ_Hm4NmjYUik"/>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-gutter py-section-padding-desktop">
+<div class="max-w-3xl">
+<span class="inline-block px-3 py-1 bg-secondary text-on-secondary font-label-caps text-label-caps mb-6 rounded-DEFAULT">GESTIÓN TÉCNICA ESPECIALIZADA</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-white mb-6">
+                        Auditoría Técnica para Seguros de Comunidades: Blindaje Real de su Edificio
+                    </h1>
+<p class="font-body-lg text-body-lg text-white/90 mb-10 leading-relaxed">
+                        La mayoría de las comunidades pagan un sobreprecio del 25% o mantienen pólizas con carencias críticas que dejan desprotegidos a los propietarios frente a siniestros graves.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="bg-secondary text-on-secondary px-8 py-4 font-headline-sm text-headline-sm rounded-DEFAULT hover:brightness-110 transition-all text-center" href="#contacto">
+                            Solicitar Auditoría de Póliza
+                        </a>
+<a class="border-2 border-white/30 text-white px-8 py-4 font-headline-sm text-headline-sm rounded-DEFAULT hover:bg-white/10 transition-all text-center" href="#valor">
+                            Saber más
+                        </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Value Proposition -->
+<section class="py-section-padding-desktop bg-surface" id="valor">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="font-headline-md text-headline-md text-primary mb-6">El valor de un mediador con visión técnica y legal</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">
+                            En LEGAL RIESGOS no solo contratamos pólizas; auditamos estructuras. Nuestra metodología combina la ingeniería técnica con la pericia jurídica para garantizar que el patrimonio de su comunidad esté protegido ante cualquier escenario.
+                        </p>
+<div class="space-y-6">
+<div class="flex gap-4 items-start">
+<div class="bg-primary-container p-3 rounded-DEFAULT shrink-0">
+<span class="material-symbols-outlined text-white" data-icon="analytics">analytics</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-1">Auditoría Preventiva de Siniestros</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Identificamos riesgos ocultos en las instalaciones comunes antes de que se conviertan en reclamaciones denegadas.</p>
+</div>
+</div>
+<div class="flex gap-4 items-start">
+<div class="bg-primary-container p-3 rounded-DEFAULT shrink-0">
+<span class="material-symbols-outlined text-white" data-icon="architecture">architecture</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-1">Revisión de Capitales de Continente</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Evitamos el infraseguro mediante una valoración técnica real del valor de reconstrucción del edificio.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="aspect-square rounded-DEFAULT overflow-hidden border border-surface-variant shadow-lg">
+<img class="w-full h-full object-cover" data-alt="A clean, minimalist architectural detail of a premium apartment complex with concrete textures and balanced geometry. Sunlight creates sharp, authoritative shadows, emphasizing the stability and legacy of the building. The image uses a professional corporate color palette of soft whites and deep navies, reflecting a sense of protected clarity and technical efficiency." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgrNw6ac20a-3hNAPsTbOPo_xI9q3JfqqruyC8aSs6w7u7NynM4EE0Sd3iHAPCGz7G0gnPE7V6zaNvVsrTD1CoJpf81YOq91Dk8lKt9z--j5krX-pYKLYkFEkclRgYkFHPZ_0Z0UTADn2XTPyEHfToYiE9Pjem1yGXrt0Ww4sEnbkXr0oDHKdXwtmijS7wZzyTbsTNZVCIEafzSQ2SOBPxSoKhvZe6DdlJ7WC2e8kP26RlUuyxp1s0Jnh3u8ANVrI9y2x-os8kHY4"/>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-white p-8 border border-surface-variant shadow-xl max-w-xs">
+<p class="italic font-headline-sm text-headline-sm text-primary">"Nuestra póliza actual nos ahorró 45.000€ en el último siniestro de aguas gracias a la auditoría previa."</p>
+<p class="mt-4 font-label-caps text-label-caps text-secondary">— Presidente, Residencial Los Arcos</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Critical Coverages - Bento Grid -->
+<section class="py-section-padding-desktop bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-gutter text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Blindaje en Coberturas Críticas</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Nuestro proceso de auditoría se centra en los puntos de fricción donde fallan la mayoría de los seguros estándar.</p>
+</div>
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Water Damage -->
+<div class="md:col-span-2 bg-white p-10 border border-surface-variant border-t-4 border-t-secondary hover:shadow-lg transition-all duration-150">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6" data-icon="water_drop">water_drop</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Daños por Agua: Gestión de Conflictos</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">El 60% de los siniestros en comunidades son por agua. Auditamos la delimitación clara entre zonas privadas y comunes, eliminando cláusulas de exclusión ambiguas que paralizan las reparaciones.</p>
+<ul class="space-y-3">
+<li class="flex items-center gap-3 font-technical-data text-technical-data text-primary">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="check_circle" data-weight="fill">check_circle</span>
+                            Localización de averías sin límite de capital
+                        </li>
+<li class="flex items-center gap-3 font-technical-data text-technical-data text-primary">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="check_circle" data-weight="fill">check_circle</span>
+                            Cobertura de exceso de consumo de agua por rotura
+                        </li>
+</ul>
+</div>
+<!-- Board RC -->
+<div class="bg-primary p-10 border border-primary-container border-t-4 border-t-secondary hover:shadow-lg transition-all duration-150 text-white">
+<span class="material-symbols-outlined text-secondary-fixed text-4xl mb-6" data-icon="gavel">gavel</span>
+<h3 class="font-headline-sm text-headline-sm mb-4">RC de la Junta Directiva</h3>
+<p class="font-body-md text-body-md text-white/80">Protección jurídica y patrimonial para Presidentes y Administradores ante decisiones erróneas o reclamaciones de copropietarios.</p>
+</div>
+<!-- Morosity Defense -->
+<div class="bg-white p-10 border border-surface-variant border-t-4 border-t-secondary hover:shadow-lg transition-all duration-150">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6" data-icon="account_balance">account_balance</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Defensa frente a Morosidad</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Asesoría jurídica integral para la reclamación de cuotas impagadas, incluyendo gastos judiciales y seguimiento procesal.</p>
+</div>
+<!-- Complex Claims -->
+<div class="md:col-span-2 bg-white p-10 border border-surface-variant border-t-4 border-t-secondary hover:shadow-lg transition-all duration-150 flex flex-col md:flex-row gap-8 items-center">
+<div class="shrink-0">
+<div class="w-24 h-24 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-container text-4xl" data-icon="verified_user">verified_user</span>
+</div>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Defensa Técnica Exclusiva</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">En siniestros de gran cuantía, desplazamos a nuestros propios peritos e ingenieros para contrarrestar la valoración de la compañía aseguradora.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Advisory Block -->
+<section class="py-section-padding-desktop bg-surface">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="bg-[#FCFBF7] border-l-4 border-primary p-12">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-6 flex items-center gap-3">
+<span class="material-symbols-outlined" data-icon="info">info</span>
+                        Nota Técnica de Riesgos
+                    </h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+<p class="mb-4">Un seguro de comunidad no es un "gasto inevitable", es el activo financiero que protege el valor de cada vivienda individual. El infraseguro es la causa número uno de quiebra financiera en comunidades tras incendios o daños estructurales.</p>
+<p>Nuestra auditoría evalúa más de 120 puntos críticos de cumplimiento normativo y técnico.</p>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between items-center pb-2 border-b border-surface-variant">
+<span class="font-label-caps text-label-caps">Capacidad de Defensa</span>
+<span class="font-technical-data text-technical-data font-bold">100% Independiente</span>
+</div>
+<div class="flex justify-between items-center pb-2 border-b border-surface-variant">
+<span class="font-label-caps text-label-caps">Tiempo de Respuesta Siniestros</span>
+<span class="font-technical-data text-technical-data font-bold">&lt; 24 Horas</span>
+</div>
+<div class="flex justify-between items-center pb-2 border-b border-surface-variant">
+<span class="font-label-caps text-label-caps">Especialización de Capital</span>
+<span class="font-technical-data text-technical-data font-bold">Auditoría de Reconstrucción</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-padding-desktop bg-primary text-white relative overflow-hidden" id="contacto">
+<div class="absolute right-0 top-0 w-1/3 h-full opacity-10 pointer-events-none">
+<img class="w-full h-full object-cover" data-alt="A textured background featuring architectural blueprints of a high-rise building. The lines are crisp and technical, laid over a deep charcoal navy backdrop. The lighting is low and focused, creating a dramatic, professional mood that communicates engineering precision and legal stability. High contrast corporate aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYSBEGjMxDdfCc8CmWQ8V4J1aTOFJ9oSRBArmLrUn_22H88ji18ogzYUxqjGdrRd9NkM1xSD8mUZlHswYD9ToFKqd8N5SUWhvyRywux9GSFby7qa4lavPYXhC5j_sJh60qskU_gUb8zbNL0XiP0QhdROmqK7WZjUxQ_sw96SL34VwcjPll0JnAQLq-3YEe5-QeS_uycRsT6sYwDtOiGnxiPu0TvbQiL95Cpgvnfki879IT5Xj1Icdo-74qn6C5EyZLPE1kbkcG8Tw"/>
+</div>
+<div class="max-w-container-max mx-auto px-gutter relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+<div>
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-6">Analizamos su póliza actual sin compromiso</h2>
+<p class="font-body-lg text-body-lg text-white/80 mb-10">
+                            Envíenos los datos de su póliza actual y nuestros técnicos realizarán un estudio comparativo de coberturas y capitales en 48 horas. Sin coste para la comunidad.
+                        </p>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary-fixed" data-icon="location_on">location_on</span>
+<span class="font-body-md text-body-md">Paseo de las Delicias número 1, 5ª Planta. 41.001 - SEVILLA</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary-fixed" data-icon="call">call</span>
+<span class="font-body-md text-body-md">+34 954 00 00 00</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary-fixed" data-icon="verified">verified</span>
+<span class="font-body-md text-body-md">Correduría Autorizada - Clave DGS F-3325</span>
+</div>
+</div>
+</div>
+<div class="bg-white p-8 md:p-12 rounded-DEFAULT shadow-2xl">
+<form class="space-y-6">
+<div>
+<label class="block font-label-caps text-label-caps text-primary mb-2">NOMBRE DEL CONTACTO / CARGO</label>
+<input class="w-full bg-surface border-surface-variant focus:border-primary focus:ring-0 text-primary py-3 px-4 transition-all" placeholder="Ej: Juan Pérez - Presidente" type="text"/>
+</div>
+<div>
+<label class="block font-label-caps text-label-caps text-primary mb-2">EMAIL PROFESIONAL</label>
+<input class="w-full bg-surface border-surface-variant focus:border-primary focus:ring-0 text-primary py-3 px-4 transition-all" placeholder="email@comunidad.com" type="email"/>
+</div>
+<div>
+<label class="block font-label-caps text-label-caps text-primary mb-2">DETALLES DE LA COMUNIDAD (DIRECCIÓN / Nº VIVIENDAS)</label>
+<textarea class="w-full bg-surface border-surface-variant focus:border-primary focus:ring-0 text-primary py-3 px-4 transition-all" placeholder="Indique brevemente el tipo de edificio..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 font-headline-sm text-headline-sm rounded-DEFAULT hover:bg-primary-container transition-all shadow-md" type="submit">
+                                Solicitar Estudio Técnico Gratis
+                            </button>
+<p class="text-on-surface-variant text-[12px] text-center italic">
+                                Al enviar este formulario, acepta nuestra política de tratamiento de datos para la realización del estudio técnico.
+                            </p>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary text-on-primary">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter py-section-padding-desktop px-gutter max-w-container-max mx-auto">
+<div class="md:col-span-1">
+<div class="font-headline-md text-headline-md text-on-primary mb-6">LEGAL RIESGOS</div>
+<p class="font-body-md text-body-md text-on-primary/70">
+                    Consultoría Técnica y Legal de Seguros. Especialistas en riesgos complejos y defensa técnica del asegurado.
+                </p>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-secondary-fixed mb-6">ESPECIALIDADES</h4>
+<ul class="space-y-3 font-body-md text-body-md text-on-primary/80">
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Seguros de Comunidades</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Responsabilidad Civil</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Siniestros Industriales</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Asesoría Jurídica</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-secondary-fixed mb-6">LEGAL</h4>
+<ul class="space-y-3 font-label-caps text-label-caps text-on-primary/80">
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Aviso Legal</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Política de Privacidad</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Defensa del Asegurado</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Cumplimiento Normativo</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-secondary-fixed mb-6">SEVILLA HQ</h4>
+<p class="font-body-md text-body-md text-on-primary/80 mb-4">
+                    Paseo de las Delicias 1, 5ª<br/>
+                    41001 Sevilla<br/>
+                    T: +34 954 00 00 00
+                </p>
+<div class="flex gap-4">
+<a class="text-on-primary/60 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="language">language</span>
+</a>
+<a class="text-on-primary/60 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</a>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-gutter py-8 border-t border-white/10 text-center">
+<p class="font-body-md text-body-md text-on-primary/50">
+                © 2024 LEGAL RIESGOS. Consultoría Técnica y Legal de Seguros. Todos los derechos reservados. Clave DGS F-3325.
+            </p>
+</div>
+</footer>
+<script>
+        // Micro-interactions
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-md', 'h-16');
+                header.classList.remove('h-20');
+            } else {
+                header.classList.remove('shadow-md', 'h-16');
+                header.classList.add('h-20');
+            }
+        });
+
+        // Smooth scroll for anchors
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body></html>
